@@ -1,0 +1,23 @@
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*\$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
