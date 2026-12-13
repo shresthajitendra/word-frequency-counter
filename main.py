@@ -9,3 +9,9 @@ def clean_punctuation(text):
     translator = str.maketrans('', '', string.punctuation)
     return text.translate(translator)
 
+def tokenize_text(text):
+    return text.split()
+
+def count_frequencies(words):
+    return Counter(words)
+
