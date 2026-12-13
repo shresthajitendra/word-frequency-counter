@@ -32,6 +32,10 @@ def display_analysis(counts,words,top_words):
 
 def main():
     text = input("Enter text for analysis: ")
+    if not text:
+        print("Error: Input text cannot be empty.")
+        print("Exiting the program...")
+        return
     
     normalized_text = normalize_text(text)
     cleaned_text = clean_punctuation(normalized_text)
